@@ -39,7 +39,7 @@ Rechtssubjekt eindeutig benennt. Jede Seite hier enthält deshalb oben einen Ide
 - Entwicklername laut Play-Eintrag: **Universe Lab**
 - Kontoinhaber laut Play-Eintrag: **Theresa de Wet Bay Mueller**, Deutschland
 - Entwickler/Autor: **Lorenzo Bay-Müller**
-- Kontakt-E-Mail der Play-Einträge: **makerlab.fffm@gmail.com** (Veto: Alias **makerlab.fffm+google-play@gmail.com**)
+- Kontakt-E-Mail der Play-Einträge: **dev@lorenzobaymueller.me** (Veto: Alias **dev@lorenzobaymueller.me**)
 - exakter App-Titel und Anwendungs-ID (Paketname)
 
 ## 🔓 Open Source, keine Tracker
